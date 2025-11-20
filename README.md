@@ -42,10 +42,7 @@ Recent Highlights
 	•	Architected multi-repo backend systems in Node.js, Sails.js & GraphQL
 	•	Engineered complex survey, analytics & operator tools at scale (React + D3.js)
 	•	Implemented enterprise-grade core banking modules & compliance systems
-	•	Automated workflows using AWS Lambda, S3, CloudFront, CI/CD, and PM2
-
-📄 Resume Attached & Referenced
-￼
+	•	Automated workflows using AWS Lambda, S3, CloudFront, CI/CD, and PM2￼
 
 ⸻
 
@@ -84,13 +81,6 @@ Here are some flagship projects I’ve built or led:
 	•	Trade-based money laundering detection (Firco Compliance Link integration)
 	•	Core banking customizations for major banks
 	•	Real-time BI reporting modules (OBIEE, Oracle stack)
-
-🌐 Modern SaaS Platforms
-	•	Full-stack MVPs built in < 6 weeks
-	•	Automations & AI copilots
-	•	Custom dashboards
-	•	Multi-tenant SaaS tools
-	•	AI-driven data processing
 
 Explore more:
 🔗 proglia.com/portfolio
